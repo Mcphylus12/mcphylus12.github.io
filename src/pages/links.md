@@ -10,6 +10,8 @@ This is a random assortment of links I’ve accrued. It’s mainly for personal 
 - [https://martinfowler.com/bliki/UnitTest.html](https://martinfowler.com/bliki/UnitTest.html)
 - <https://gauge.org/>
 - [Microsoft Fakes](https://learn.microsoft.com/en-us/visualstudio/test/isolating-code-under-test-with-microsoft-fakes)
+- <https://reqnroll.net/>
+- <https://microsoft.github.io/coyote/>
 
 ### Team Organisation
 
