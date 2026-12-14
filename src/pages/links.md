@@ -104,6 +104,7 @@ This is a random assortment of links I’ve accrued. It’s mainly for personal 
 - <https://www.hangfire.io/>
 - <https://coolify.io/>
 - <https://lefthook.dev/>
+- <https://supabase.com/>
 
 ### Other
 
